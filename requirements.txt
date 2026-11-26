@@ -1,0 +1,7 @@
+
+opcua
+streamlit
+pandas
+plotly
+numpy
+streamlit-autorefresh
